@@ -1,0 +1,37 @@
+name: truly_suite_float_player
+description: "Floating Player by Truly Suite: a YouTube video floating over your other apps."
+publish_to: 'none'
+
+version: 0.1.0+1
+
+environment:
+  sdk: ">=3.4.0 <4.0.0"
+  flutter: ">=3.22.0"
+
+# iPhone and iPad only.
+dependencies:
+  flutter:
+    sdk: flutter
+  # The whole app: the list, the player, About.
+  truly_youtube_player:
+    path: ../packages/truly_youtube_player
+  truly_ui:
+    path: ../packages/truly_ui
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+  # The launcher icons (branding/truly-suite-icons/make_icons.js draws them).
+  flutter_launcher_icons: ^0.14.4
+
+# Drawn by branding/truly-suite-icons/make_icons.js into assets/icon; then
+# run `dart run flutter_launcher_icons`.
+flutter_launcher_icons:
+  android: false
+  ios: true
+  image_path_ios: "assets/icon/app_icon_ios.png"
+  remove_alpha_ios: true
+
+flutter:
+  uses-material-design: true
