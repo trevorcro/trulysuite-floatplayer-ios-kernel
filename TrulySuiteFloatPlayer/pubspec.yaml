@@ -8,7 +8,7 @@ environment:
   sdk: ">=3.4.0 <4.0.0"
   flutter: ">=3.22.0"
 
-# iPhone and iPad only.
+# iPhone, iPad and Android.
 dependencies:
   flutter:
     sdk: flutter
@@ -28,7 +28,12 @@ dev_dependencies:
 # Drawn by branding/truly-suite-icons/make_icons.js into assets/icon; then
 # run `dart run flutter_launcher_icons`.
 flutter_launcher_icons:
-  android: false
+  image_path: "assets/icon/app_icon.png"
+  android: true
+  adaptive_icon_background: "assets/icon/app_icon_background.png"
+  adaptive_icon_foreground: "assets/icon/app_icon_foreground.png"
+  adaptive_icon_foreground_inset: 0
+  min_sdk_android: 24
   ios: true
   image_path_ios: "assets/icon/app_icon_ios.png"
   remove_alpha_ios: true

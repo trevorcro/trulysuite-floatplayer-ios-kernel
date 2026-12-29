@@ -16,6 +16,10 @@ dependencies:
   http: ^1.6.0
   # The list of videos, kept on this phone.
   shared_preferences: ^2.5.5
+  # Android: the app in the floating window (an iPhone's player floats
+  # by itself).
+  truly_picture_in_picture:
+    path: ../truly_picture_in_picture
   truly_ui:
     path: ../truly_ui
 

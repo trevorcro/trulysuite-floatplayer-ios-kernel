@@ -1,0 +1,24 @@
+name: truly_picture_in_picture
+description: "The app shrunk into Android's floating window (picture in picture), asked for by a button. Floating Player by Truly Suite first (2026-12-29)."
+publish_to: 'none'
+version: 0.1.0
+
+environment:
+  sdk: ">=3.4.0 <4.0.0"
+  flutter: ">=3.22.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+dev_dependencies:
+  flutter_lints: ^4.0.0
+
+flutter:
+  # Android only (android/, TrulyPictureInPicturePlugin.kt). An iPhone floats
+  # a video, not an app: its own player does it.
+  plugin:
+    platforms:
+      android:
+        package: com.trulysuite.truly_picture_in_picture
+        pluginClass: TrulyPictureInPicturePlugin
