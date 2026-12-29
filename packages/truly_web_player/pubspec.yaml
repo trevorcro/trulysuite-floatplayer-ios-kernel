@@ -17,6 +17,9 @@ dependencies:
   # Android: the app in the floating window.
   truly_picture_in_picture:
     path: ../truly_picture_in_picture
+  # Where the sound plays: the phone's own list of outputs.
+  truly_audio_output:
+    path: ../truly_audio_output
   truly_ui:
     path: ../truly_ui
 

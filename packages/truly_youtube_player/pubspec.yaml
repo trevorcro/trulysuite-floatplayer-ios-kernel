@@ -23,6 +23,9 @@ dependencies:
   # Links shared to the app (YouTube's Share, any browser's).
   truly_share_receive:
     path: ../truly_share_receive
+  # Where the sound plays: the phone's own list of outputs.
+  truly_audio_output:
+    path: ../truly_audio_output
   truly_ui:
     path: ../truly_ui
   # Every other website: a small browser that plays and floats its video.

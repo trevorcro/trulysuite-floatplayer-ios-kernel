@@ -10,8 +10,8 @@
 # apple_build.ps1 to copy it into every build repo.
 #
 # Different here: no entitlements (no App Group, the link goes in the app's
-# address), and APPLICATION_EXTENSION_API_ONLY is off, for the one call that
-# opens the app (ShareViewController.swift).
+# address). APPLICATION_EXTENSION_API_ONLY has to be YES: Xcode refuses the
+# archive without it.
 require 'xcodeproj'
 
 EXT_NAME = 'ShareLink'
@@ -67,7 +67,7 @@ ext.build_configurations.each do |config|
   s['TARGETED_DEVICE_FAMILY'] = '1,2'
   s['SDKROOT'] = 'iphoneos'
   s['SKIP_INSTALL'] = 'YES'
-  s['APPLICATION_EXTENSION_API_ONLY'] = 'NO'
+  s['APPLICATION_EXTENSION_API_ONLY'] = 'YES'
   s['ENABLE_BITCODE'] = 'NO'
   s['LD_RUNPATH_SEARCH_PATHS'] = ['$(inherited)', '@executable_path/Frameworks',
                                   '@executable_path/../../Frameworks']
