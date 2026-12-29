@@ -1,5 +1,5 @@
 name: truly_youtube_player
-description: "YouTube videos in YouTube's own embedded player, opened in the iPhone's player so they can float over other apps (Floating Player by Truly Suite)."
+description: "YouTube videos in YouTube's own embedded player, opened in the iPhone's player so they can float over other apps (Float Player by Truly)."
 publish_to: 'none'
 version: 0.1.0
 
@@ -20,8 +20,14 @@ dependencies:
   # by itself).
   truly_picture_in_picture:
     path: ../truly_picture_in_picture
+  # Links shared to the app (YouTube's Share, any browser's).
+  truly_share_receive:
+    path: ../truly_share_receive
   truly_ui:
     path: ../truly_ui
+  # Every other website: a small browser that plays and floats its video.
+  truly_web_player:
+    path: ../truly_web_player
 
 dev_dependencies:
   flutter_test:

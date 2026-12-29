@@ -457,10 +457,24 @@ packages:
       relative: true
     source: path
     version: "0.1.0"
+  truly_share_receive:
+    dependency: "direct main"
+    description:
+      path: "../packages/truly_share_receive"
+      relative: true
+    source: path
+    version: "0.1.0"
   truly_ui:
     dependency: "direct main"
     description:
       path: "../packages/truly_ui"
+      relative: true
+    source: path
+    version: "0.1.0"
+  truly_web_player:
+    dependency: transitive
+    description:
+      path: "../packages/truly_web_player"
       relative: true
     source: path
     version: "0.1.0"

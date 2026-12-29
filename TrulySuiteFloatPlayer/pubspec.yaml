@@ -1,5 +1,5 @@
 name: truly_suite_float_player
-description: "Floating Player by Truly Suite: a YouTube video floating over your other apps."
+description: "Float Player by Truly: a YouTube video floating over your other apps."
 publish_to: 'none'
 
 version: 0.1.0+1
@@ -15,6 +15,10 @@ dependencies:
   # The whole app: the list, the player, About.
   truly_youtube_player:
     path: ../packages/truly_youtube_player
+  # Links shared to the app; its Android share activity is declared in this
+  # app's manifest.
+  truly_share_receive:
+    path: ../packages/truly_share_receive
   truly_ui:
     path: ../packages/truly_ui
 
