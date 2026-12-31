@@ -34,6 +34,10 @@ dev_dependencies:
   flutter_lints: ^4.0.0
   # The launcher icons (branding/truly-suite-icons/make_icons.js draws them).
   flutter_launcher_icons: ^0.14.4
+  # Google Play's screenshots (tool/store_screens_test.dart).
+  shared_preferences: ^2.5.6
+  truly_store_screens:
+    path: ../packages/truly_store_screens
 
 # Drawn by branding/truly-suite-icons/make_icons.js into assets/icon; then
 # run `dart run flutter_launcher_icons`.
