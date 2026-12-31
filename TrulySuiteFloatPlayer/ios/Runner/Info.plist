@@ -32,6 +32,8 @@
 			<key>CFBundleURLSchemes</key>
 			<array>
 				<string>trulyfloat</string>
+				<!-- A Truly Suite Launcher opens the app by it. -->
+				<string>com.trulysuite.floatplayer</string>
 			</array>
 		</dict>
 	</array>
