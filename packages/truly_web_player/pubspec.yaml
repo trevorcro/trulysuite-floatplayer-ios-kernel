@@ -1,5 +1,5 @@
 name: truly_web_player
-description: "A web page's own video, played by itself and floated over other apps, in a small browser inside the app (Float Player by Truly)."
+description: "A web page's own video, played by itself and floated over other apps, in a small browser inside the app (Surf and Float Browser)."
 publish_to: 'none'
 version: 0.1.0
 
@@ -14,6 +14,8 @@ dependencies:
   # Playing without a tap first: each platform's own switch for it.
   webview_flutter_android: ^4.14.1
   webview_flutter_wkwebview: ^3.26.1
+  # The open tabs, kept on this phone.
+  shared_preferences: ^2.5.5
   # Android: the app in the floating window.
   truly_picture_in_picture:
     path: ../truly_picture_in_picture
@@ -27,3 +29,5 @@ dev_dependencies:
   flutter_test:
     sdk: flutter
   flutter_lints: ^4.0.0
+  # The tests' stand-in web view.
+  webview_flutter_platform_interface: ^2.15.1

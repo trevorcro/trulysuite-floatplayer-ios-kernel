@@ -1,4 +1,4 @@
-// Float Player in the iPhone's Share sheet (the user, 2026-12-29: "accepts
+// Surf and Float Browser in the iPhone's Share sheet (the user, 2026-12-29: "accepts
 // shares from youtube and any other website"). It shows nothing of its own:
 // the link shared opens the app at trulyfloat://share?text=<what was shared>,
 // where truly_share_receive (TrulyShareReceive.linkScheme) hears it. No App
@@ -70,13 +70,13 @@ final class ShareViewController: UIViewController {
   @MainActor
   private func copy(_ text: String) {
     UIPasteboard.general.string = text
-    say("The link is copied. Open Float Player by Truly and tap Paste link.")
+    say("The link is copied. Open Surf and Float Browser and tap Paste link.")
   }
 
   @MainActor
   private func say(_ words: String) {
     let alert = UIAlertController(
-      title: "Float Player by Truly", message: words, preferredStyle: .alert)
+      title: "Surf and Float Browser", message: words, preferredStyle: .alert)
     alert.addAction(UIAlertAction(title: "OK", style: .default) { _ in self.finish() })
     present(alert, animated: true)
   }

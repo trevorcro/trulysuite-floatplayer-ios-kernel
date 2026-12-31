@@ -1,6 +1,6 @@
-# Float Player by Truly — iOS build repository
+# Surf and Float Browser — iOS build repository
 
-This repository exists solely to build the Float Player by Truly iOS application on a
+This repository exists solely to build the Surf and Float Browser iOS application on a
 hosted build service. It is not an open-source project.
 
 All rights reserved. See [LICENSE.txt](LICENSE.txt). No right to use,

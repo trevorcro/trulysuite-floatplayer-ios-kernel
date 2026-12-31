@@ -1,5 +1,5 @@
 name: truly_youtube_player
-description: "YouTube videos in YouTube's own embedded player, opened in the iPhone's player so they can float over other apps (Float Player by Truly)."
+description: "YouTube videos in YouTube's own embedded player, opened in the iPhone's player so they can float over other apps (Surf and Float Browser)."
 publish_to: 'none'
 version: 0.1.0
 
@@ -12,6 +12,8 @@ dependencies:
     sdk: flutter
   # The page YouTube's player runs in (WKWebView on an iPhone).
   webview_flutter: ^4.14.1
+  # The player's iframe on the web, and the browser's small window.
+  web: ^1.1.1
   # A video's title, from YouTube's public oEmbed address (no key).
   http: ^1.6.0
   # The list of videos, kept on this phone.

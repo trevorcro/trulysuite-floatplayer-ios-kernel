@@ -1,4 +1,4 @@
-# Float Player's Share Extension target (ShareLink), added to the Xcode
+# Surf and Float Browser's Share Extension target (ShareLink), added to the Xcode
 # project on the Mac that builds it (2026-12-29). tools/apple/apple_build.yml
 # runs this (`ruby ios/extensions/add_targets.rb`, from the app's folder,
 # before `flutter build ios --config-only`) in the runner's checkout only; it
@@ -88,4 +88,4 @@ runner.build_phases.move(embed, thin) if thin && runner.build_phases.index(embed
 runner.add_dependency(ext) unless runner.dependencies.any? { |d| d.target == ext }
 
 project.save
-puts "add_targets.rb (Float Player): #{EXT_NAME} is in Runner"
+puts "add_targets.rb (Surf and Float Browser): #{EXT_NAME} is in Runner"

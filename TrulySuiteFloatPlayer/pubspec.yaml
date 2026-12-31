@@ -1,5 +1,5 @@
 name: truly_suite_float_player
-description: "Float Player by Truly: a YouTube video floating over your other apps."
+description: "Surf and Float Browser: a browser whose videos float over your other apps."
 publish_to: 'none'
 
 version: 0.1.0+1
@@ -21,6 +21,12 @@ dependencies:
     path: ../packages/truly_share_receive
   truly_ui:
     path: ../packages/truly_ui
+  # "A new version is available", from trulysuite.com; no account.
+  truly_app_update:
+    path: ../packages/truly_app_update
+  # Whether the app is the floating window now.
+  truly_picture_in_picture:
+    path: ../packages/truly_picture_in_picture
 
 dev_dependencies:
   flutter_test:
