@@ -37,5 +37,11 @@
 		<key>NSExtensionPrincipalClass</key>
 		<string>$(PRODUCT_MODULE_NAME).ShareViewController</string>
 	</dict>
+	<key>TrulyShareCopies</key>
+	<true/>
+	<key>TrulyShareRefused</key>
+	<string>The link is copied. Open Surf and Float Browser and tap Paste link.</string>
+	<key>TrulyShareScheme</key>
+	<string>trulyfloat</string>
 </dict>
 </plist>
